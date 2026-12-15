@@ -1,6 +1,6 @@
 # TetrixAIDb Go SDK
 
-Go client for [TetrixAIDb](https://github.com/deskree-inc/tetrix-ee), the
+Go client for [TetrixAIDb](https://github.com/deskree-inc/metafour-ee), the
 AI-native database daemon that unifies vector, keyword, graph, and object
 storage behind a single binary protocol. Connection pooling, auth-on-connect,
 and retries — standard library only, zero external dependencies.
